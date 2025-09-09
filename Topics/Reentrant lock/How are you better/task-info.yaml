@@ -1,0 +1,17 @@
+type: choice
+is_multiple_choice: false
+options:
+  - text: ReentrantLock is automatically managed by the Java Virtual Machine (JVM)
+  - text: ReentrantLock allows for more fine-grained control over lock acquisition and
+      release
+  - text: ReentrantLock is faster and more efficient
+  - text: ReentrantLock can be used without any synchronization issues
+files:
+  - name: src/Task.java
+    visible: true
+    learner_created: false
+feedback_link: https://hyperskill.org/learn/step/35015#comment
+status: Solved
+record: -1
+custom_name: How are you better?
+local_check: false

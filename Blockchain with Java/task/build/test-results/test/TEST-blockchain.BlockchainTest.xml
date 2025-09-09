@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="blockchain.BlockchainTest" tests="8" skipped="0" failures="0" errors="0" timestamp="2025-09-08T21:46:10" hostname="DESKTOP-US93H51" time="0.033">
+  <properties/>
+  <testcase name="addBlock_shouldAddNewBlock()" classname="blockchain.BlockchainTest" time="0.012"/>
+  <testcase name="constructor_shouldInitializeCorrectly()" classname="blockchain.BlockchainTest" time="0.001"/>
+  <testcase name="addBlock_shouldLinkCorrectly()" classname="blockchain.BlockchainTest" time="0.004"/>
+  <testcase name="isValid_shouldReturnFalseBecauseNotConnected()" classname="blockchain.BlockchainTest" time="0.004"/>
+  <testcase name="addBlock_shouldIncrementId()" classname="blockchain.BlockchainTest" time="0.004"/>
+  <testcase name="isValid_shouldReturnTrue()" classname="blockchain.BlockchainTest" time="0.002"/>
+  <testcase name="isValid_shouldReturnFalseBecauseEmpty()" classname="blockchain.BlockchainTest" time="0.001"/>
+  <testcase name="toString_shouldProvideAllInfo()" classname="blockchain.BlockchainTest" time="0.002"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

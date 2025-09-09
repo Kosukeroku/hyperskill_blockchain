@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="blockchain.StringUtilTest" tests="1" skipped="0" failures="0" errors="0" timestamp="2025-09-08T21:46:10" hostname="DESKTOP-US93H51" time="0.001">
+  <properties/>
+  <testcase name="calculateHash_shouldCalculateValidHash()" classname="blockchain.StringUtilTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

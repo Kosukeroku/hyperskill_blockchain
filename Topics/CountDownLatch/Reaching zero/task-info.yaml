@@ -1,0 +1,15 @@
+type: choice
+is_multiple_choice: false
+options:
+  - text: "Yes, by calling the\_<code>reset()</code>\_method."
+  - text: "Yes, by calling the\_<code>setCount()</code>\_method."
+  - text: "No, once the count has reached zero, it can't be reset."
+  - text: "Yes, by creating a new\_<code>CountDownLatch</code>\_object."
+files:
+  - name: src/Task.java
+    visible: true
+    learner_created: false
+feedback_link: https://hyperskill.org/learn/step/36172#comment
+status: Solved
+record: -1
+local_check: false

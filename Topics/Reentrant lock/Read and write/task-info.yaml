@@ -1,0 +1,19 @@
+type: choice
+is_multiple_choice: false
+options:
+  - text: "The read lock is exclusive, allowing only one thread to read at a time, while\
+    \ the write lock permits multiple threads to write"
+  - text: Both the read lock and the write lock are exclusive and allow only one thread
+      to access at a time
+  - text: "The read lock allows multiple threads to read simultaneously, while the write\
+    \ lock is exclusive"
+  - text: "The read lock allows multiple threads to read simultaneously, while the write\
+    \ lock enforces a strict order of write access"
+files:
+  - name: src/Task.java
+    visible: true
+    learner_created: false
+feedback_link: https://hyperskill.org/learn/step/35018#comment
+status: Solved
+record: -1
+local_check: false

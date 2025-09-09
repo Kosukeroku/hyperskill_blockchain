@@ -1,0 +1,7 @@
+content:
+  - Theory
+  - Runnable state
+  - A thread in NEW state
+  - The magic of RUNNABLE state
+  - Print name of TERMINATED thread
+  - The current state of a thread

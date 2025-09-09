@@ -1,0 +1,25 @@
+type: matching
+captions:
+  - <code>compareAndSet()</code>
+  - <code>getAndIncrement()</code>
+  - <code>incrementAndGet()</code>
+  - <code>lazySet()</code>
+options:
+  - "Eventually sets the value to the given updated value, but is not guaranteed to\
+  \ perform immediately nor to synchronize with other threads."
+  - Increments the current value and returns the new value.
+  - Atomically sets the value to the given updated value if the current value == the
+    expected value.
+  - Increments the current value and returns the old value.
+files:
+  - name: src/Task.java
+    visible: true
+    learner_created: false
+feedback_link: https://hyperskill.org/learn/step/29307#comment
+status: Solved
+record: -1
+ordering:
+  - 0
+  - 1
+  - 2
+  - 3

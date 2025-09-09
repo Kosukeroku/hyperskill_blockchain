@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="blockchain.BlockTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2025-09-08T21:46:10" hostname="DESKTOP-US93H51" time="0.07">
+  <properties/>
+  <testcase name="constructor_shouldCreateValidTimestamp()" classname="blockchain.BlockTest" time="0.057"/>
+  <testcase name="constructor_shouldSetDifferentHashesForDifferentBlocks()" classname="blockchain.BlockTest" time="0.009"/>
+  <testcase name="toString_shouldProvideAllInfo()" classname="blockchain.BlockTest" time="0.002"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

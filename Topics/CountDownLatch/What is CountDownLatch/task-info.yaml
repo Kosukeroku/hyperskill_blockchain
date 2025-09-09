@@ -1,0 +1,17 @@
+type: choice
+is_multiple_choice: false
+options:
+  - text: A synchronization aid that allows one or more threads to wait until a set
+      of operations performed in other threads completes
+  - text: A technique to lock a method or block of code to prevent multiple thread access
+  - text: A method to count the number of objects in a collection
+  - text: A method to count the number of active threads in a program
+files:
+  - name: src/Task.java
+    visible: true
+    learner_created: false
+feedback_link: https://hyperskill.org/learn/step/36168#comment
+status: Solved
+record: -1
+custom_name: What is CountDownLatch?
+local_check: false

@@ -1,0 +1,15 @@
+type: choice
+is_multiple_choice: false
+options:
+  - text: They guarantee thread-safety.
+  - text: They require explicit locking mechanisms.
+  - text: They are not thread-safe.
+  - text: They only work in single-threaded programs.
+files:
+  - name: src/Task.java
+    visible: true
+    learner_created: false
+feedback_link: https://hyperskill.org/learn/step/29305#comment
+status: Solved
+record: -1
+local_check: false
